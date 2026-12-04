@@ -11,7 +11,7 @@ content:
     label: 博客文章
     type: collection
     path: src/content/posts
-    format: yaml-frontmatter
+    
     filename:
       template: "{primary}.md"
       field: create
