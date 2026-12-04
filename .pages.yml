@@ -12,7 +12,6 @@ content:
     type: collection
     path: src/content/posts
     format: yaml-frontmatter
-
     filename:
       template: "{primary}.md"
       field: create
@@ -65,10 +64,3 @@ content:
       - name: body
         label: 正文
         type: rich-text
-        options:
-          media: images
-          path: public/images
-
-settings:
-  content:
-    merge: true
