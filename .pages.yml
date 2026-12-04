@@ -1,57 +1,13 @@
-media:
-  - name: images
-    label: 图片
-    input: public/images
-    output: /images
-    extensions: [jpg, jpeg, png, webp, gif, svg]
+media: public/images
 
 content:
   - name: posts
     label: 博客文章
     type: collection
     path: src/content/posts
-
-    filename:
-      template: "{primary}.md"
-      field: create
-
-    view:
-      fields: [title, published, category, draft]
-      primary: title
-      sort: [published]
-      default:
-        sort: published
-        order: desc
-
     fields:
       - name: title
-        label: 文章标题
         type: string
         required: true
-
-      - name: published
-        label: 发布日期
-        type: date
-        options:
-          format: yyyy-MM-dd
-
-      - name: description
-        label: 文章摘要
-        type: text
-
-      - name: category
-        label: 分类
-        type: string
-
-      - name: draft
-        label: 草稿
-        type: boolean
-        default: false
-
       - name: body
-        label: 正文
         type: rich-text
-
-settings:
-  content:
-    merge: true
