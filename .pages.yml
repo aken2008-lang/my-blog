@@ -39,19 +39,6 @@ content:
         label: 文章摘要
         type: text
 
-      - name: image
-        label: 封面图片
-        type: image
-        options:
-          media: images
-          # 如果封面都放在 public/images 根目录，就不要写 path
-          # path: posts   # 只有当封面在子文件夹时才需要
-
-      - name: tags
-        label: 标签
-        type: string
-        list: true
-
       - name: category
         label: 分类
         type: string
@@ -59,10 +46,7 @@ content:
       - name: draft
         label: 草稿
         type: boolean
-
-      - name: lang
-        label: 文章语言
-        type: string
+        default: false
 
       - name: body
         label: 正文
@@ -70,4 +54,4 @@ content:
 
 settings:
   content:
-    merge: true          # 保留 frontmatter 里未定义的字段，避免旧文章被砍掉字段
+    merge: true
